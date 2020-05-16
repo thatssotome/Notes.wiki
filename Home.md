@@ -1,1 +1,2 @@
-![](newapp.PNG)Welcome to the Notes wiki!
+![](/newapp.PNG)Welcome to the Notes wiki!
+
