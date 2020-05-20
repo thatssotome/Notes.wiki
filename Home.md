@@ -120,3 +120,9 @@ Define the files in the app as _var note_ to the `(Note)BindingContext` of the D
 `OnSaveButtonClicked`  (event handler )–the   event handler is executed, the Note instance is saved to the Database, with its own IF/else statement from the `NoteDatabase` class in the **Data** folder
 
 <br>`OnDeleteButtonClicked` event handler delete the Note instance in the database, with its own IF/ELSE statement written in the `NoteDatabase` class in the **Data** folder 
+
+| App           | Files         | Comparison  |
+| ------------- |:-------------:| -----:|
+| ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)   | Note.cs<br>Note.cs</br> | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
