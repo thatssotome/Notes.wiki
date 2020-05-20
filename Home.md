@@ -121,8 +121,14 @@ Define the files in the app as _var note_ to the `(Note)BindingContext` of the D
 
 <br>`OnDeleteButtonClicked` event handler delete the Note instance in the database, with its own IF/ELSE statement written in the `NoteDatabase` class in the **Data** folder 
 
-| App           | Files         | Comparison  |
-| ------------- |:-------------:| -----:|
-| ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)   | Note.cs<br>Note.cs</br> | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| App           | Files         | MultiPage | Database |
+| ------------- |:-------------:| ---------:|----------|
+| ![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)   | App.xaml.cs<br>App.xaml.cs</br> | ![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png)|![data](https://github.com/thatssotome/Notes/blob/Database/noteentrydata.png)|
+| function connection to database | NoteDatabase.cs | add the file|![data](https://github.com/thatssotome/Notes/blob/Database/noteentrydata.png)|
+| changes to note.cs      | Note.cs      |   ![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png) | ![data](https://github.com/thatssotome/Notes/blob/Database/noteentrydata.png)|
+| ![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) | NoteEntryPage.xaml.cs      |   ![data](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png) | ![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png)|
+| ![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) | NotePage.xaml.cs      |   ![data](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png) | ![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png)|
+
+| MultiPage          | Database         | 
+| :----------------: |:----------------:|
+|notefiles ![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png)  |notefiles![multi](https://github.com/thatssotome/Notes/blob/Database/noteentrymulti.png) |
