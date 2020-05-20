@@ -1,20 +1,25 @@
-# The First Single Page Note 
-* Can add, save, and delete notes in one page 
-## * Add entry to the app 
-* Save Button Save the Notes 
-* Delete Button clears the note 
-***
-
+# SinglePage App Note 
+   ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)    ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) 
+* Add entry to the app 
 * Save Button Save the Notes 
 * Delete Button clears the note 
 
+## MainPage.xaml
+Layout of the User Interface 
+* 	Label –to display the text 
+* 	Grid –where to map out the text 
+* 	Editor –the text input, for user to input the text 
+* 	Button –2 buttons: Save and Delete 
 
-![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)* Save Button Save the Notes 
-* Delete Button clears the note
- ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)
+## MainPage.xaml.cs 
+The function of the User Interface 
+* Creates a string for **_fileName** = the file Path 
+* Initialize opening the file IF the file Exists 
+* SaveButton—save the text input to _fileName string 
+* DeleteButton –IF/ELSE statement, to delete IF **_fileName** exists, ElSE empty 
 
-***
-First Header | Second Header
------------- | -------------
-Content cell 1 | ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)
-Content column 1 | Content column 2
+
+
+
+
+
