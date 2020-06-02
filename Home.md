@@ -6,6 +6,10 @@
 - [x] Run Android Simulation to test Android deployment 
 - [x] Run iPhone simulation WITHOUT owning a MAC to test iOS deployment 
 
+![final](https://github.com/thatssotome/Notes/blob/master/finalnote.JPG)
+![database](https://github.com/thatssotome/Notes/blob/Database/databasenoteentry.PNG)
+
+
 # SinglePage App Note 
    ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)    ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) 
 * Add entry to the app 
