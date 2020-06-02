@@ -31,11 +31,45 @@
 - [x] Synchronize local application storage to Database storage
 - [x] Allow user to add, edit, save, and delete to database 
 
+![database](https://github.com/thatssotome/Notes/blob/Database/database.PNG) ![database](https://github.com/thatssotome/Notes/blob/Database/databasenoteentry.PNG)
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Comparison: Multipage vs Database    
+
+***
+# Comparison: Multipage vs Database
+ ### Note.cs in Models
+- [x] Storage of notes data in the database Note class in Model folder to store data 
+- [x] Marked the `ID` of the Note class with `PrimaryKey` and `AutoIncrement` 
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note.cs in Models: Multipage vs [Database](https://github.com/thatssotome/Notes/blob/Database/README.md)  
  ------
-![noteentrycomparison](https://github.com/thatssotome/Notes/blob/database_compare/noteentrycomp.PNG) 
+ ![notecscomparison](https://github.com/thatssotome/Notes/blob/Database/notecscomp.PNG)
 
+
+***
+### App.xaml.cs 
+- [x] Hiddened backend application of the app
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; App.xaml.cs: Multipage vs Database    
+ ------
+ ![noteappcomparison](https://github.com/thatssotome/Notes/blob/Database/noteappcomp.PNG)
+
+***
+### NotesPage.xaml.cs 
+- [x] Synchronize notes page list view of the data in the database with notes item in local app 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NotesPage.xaml.cs : Multipage vs Database    
+ ------
+   ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecomp.PNG)
+
+***
+### NoteEntryPage.xaml.cs 
+
+- [x] Synchronize notes entry, and execute the `OnSaveButtonClicked`  (event handler ) with Database
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NoteEntryPage.xaml.cs  : Multipage vs Database    
+ ------
+![noteentrycomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycomp.PNG) 
 ***
 
 | App           | Files         | MultiPage | Database |
