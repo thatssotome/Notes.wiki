@@ -49,7 +49,7 @@
 ### App.xaml.cs 
 - [x] Hiddened backend application of the app
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; App.xaml.cs: Multipage vs Database    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Multipage](https://github.com/thatssotome/Notes/blob/Multipage/Notes/App.xaml.cs) vs [Database](https://github.com/thatssotome/Notes/blob/Database/Notes/App.xaml.cs) 
  ------
 
 ![noteappcomparison](https://github.com/thatssotome/Notes/blob/Database/noteappcomp.PNG)
@@ -57,7 +57,7 @@
 ### NotesPage.xaml.cs 
 - [x] Synchronize notes page list view of the data in the database with notes item in local app 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NotesPage.xaml.cs : Multipage vs Database    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Multipage](https://github.com/thatssotome/Notes/blob/Multipage/Notes/NotesPage.xaml.cs) vs [Database](https://github.com/thatssotome/Notes/blob/Database/Notes/NotesPage.xaml.cs)
  ------
 
 |Multipage        | Database     |
@@ -70,7 +70,7 @@
 
 - [x] Synchronize notes entry, and execute the `OnSaveButtonClicked`  (event handler ) with Database
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NoteEntryPage.xaml.cs  : Multipage vs Database    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Multipage](https://github.com/thatssotome/Notes/blob/Multipage/Notes/NoteEntryPage.xaml.cs) vs [Database](https://github.com/thatssotome/Notes/blob/Database/Notes/NoteEntryPage.xaml.cs)    
  ------
 
 |Multipage        | Database     |
