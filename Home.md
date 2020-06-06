@@ -45,7 +45,7 @@
  ------
 | App         | MultiPage     | Database    | 
 | :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/mppcomp.png) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/datacomp.PNG)  |
+|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notecscompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notecscompdata.PNG)  |
 
 
 
