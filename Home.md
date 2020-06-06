@@ -24,7 +24,7 @@
 - [x] Database and local storage within the App
 - [x] Allow user to add, edit, save, and delete
 
-   ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG)    ![single](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) 
+   ![multientry](https://github.com/thatssotome/Notes/blob/Multipage/mpp_note_entry.PNG)    ![multinotes](https://github.com/thatssotome/Notes/blob/Multipage/mpp_note.PNG) 
 
 # 3. Connect  to a [Database](https://github.com/thatssotome/Notes/blob/Database/README.md)
 - [x] Connect to a Database and API testing 
