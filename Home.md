@@ -69,7 +69,7 @@
  ------
  | App         | MultiPage     | Database    | 
 | :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/mppcomp.png) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/datacomp.PNG)  |
+|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompdata.PNG)  |
 
 ***
 ### NoteEntryPage.xaml.cs 
@@ -80,7 +80,7 @@
  ------
 | App         | MultiPage     | Database    | 
 | :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/mppcomp.png) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/datacomp.PNG)  |
+|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompdata.PNG)  |
 
 
 ***
