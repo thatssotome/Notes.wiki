@@ -41,35 +41,29 @@
 - [x] Marked the `ID` of the Note class with `PrimaryKey` and `AutoIncrement` 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note.cs in Models: Multipage vs [Database](https://github.com/thatssotome/Notes/blob/Database/README.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Multipage](https://github.com/thatssotome/Notes/blob/Multipage/Notes/Models/Note.cs) vs [Database](https://github.com/thatssotome/Notes/blob/Database/Notes/Models/Note.cs)  
  ------
-| App         | MultiPage     | Database    | 
-| :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notecscompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notecscompdata.PNG)  |
 
-
-
-
+![notecscomparison](https://github.com/thatssotome/Notes/blob/Database/notecscomp.PNG)
 ***
 ### App.xaml.cs 
 - [x] Hiddened backend application of the app
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; App.xaml.cs: Multipage vs Database    
  ------
-| App         | MultiPage     | Database    | 
-| :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/mppcomp.png) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/datacomp.PNG)  |
 
-
+![noteappcomparison](https://github.com/thatssotome/Notes/blob/Database/noteappcomp.PNG)
 ***
 ### NotesPage.xaml.cs 
 - [x] Synchronize notes page list view of the data in the database with notes item in local app 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NotesPage.xaml.cs : Multipage vs Database    
  ------
- | App         | MultiPage     | Database    | 
-| :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompdata.PNG)  |
+
+|Multipage        | Database     |
+| :----------------: |:----------------:|
+|![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompmpp.PNG) |  ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/notespagecompdata.PNG) |
+| ![multinotes](https://github.com/thatssotome/Notes/blob/Multipage/mpp_note.PNG)  |![database](https://github.com/thatssotome/Notes/blob/Database/database.PNG) |
 
 ***
 ### NoteEntryPage.xaml.cs 
@@ -78,11 +72,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NoteEntryPage.xaml.cs  : Multipage vs Database    
  ------
-| App         | MultiPage     | Database    | 
-| :----------------: |:----------------:|:----------------:|
-|![app](https://github.com/thatssotome/Notes/blob/master/newapp.PNG) |![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompdata.PNG)  |
 
-
+|Multipage        | Database     |
+| :----------------: |:----------------:|
+|![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompmpp.PNG) | ![notespagecomparison](https://github.com/thatssotome/Notes/blob/Database/noteentrycompdata.PNG)  |
+|![multientry](https://github.com/thatssotome/Notes/blob/Multipage/mpp_note_entry.PNG)  |![dataentry](https://github.com/thatssotome/Notes/blob/Database/databasenoteentry.PNG) |
 ***
 # Styling
 - [x] All the functions and layouts are done 
